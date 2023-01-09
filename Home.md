@@ -19,3 +19,13 @@ def huuhaa(etunimi, sukunimi):
 ```
 
 | Asetus | Arvo |
+|---|---|
+RAM | 64 GB
+CPU | Intel i7
+HDU | 8 TB
+NIC | 10 Gbps
+
+> :warning: Älä koskaan koodaa yli kahta tuntia yhteenmenoon!
+
+> :bulb: Kätevä tapa...
+
